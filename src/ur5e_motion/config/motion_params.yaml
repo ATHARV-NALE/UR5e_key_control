@@ -1,0 +1,6 @@
+motion_interface_node:
+  ros__parameters:
+    motion_duration: 3.0      # seconds per motion
+    publish_rate: 500.0        # Hz — joint_state publish rate
+    base_link: "base_link"     # KDL chain root
+    tip_link: "tool0"          # KDL chain tip (UR5e flange)
